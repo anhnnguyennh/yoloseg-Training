@@ -1,0 +1,6 @@
+path: /Users/moonha/Downloads/yolomodeltraining/yolo_dataset
+train: train/images
+val: val/images
+
+nc: 1
+names: ['tactile_paving']

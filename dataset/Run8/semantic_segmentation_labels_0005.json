@@ -1,0 +1,1 @@
+{"(0, 0, 0, 0)": {"class": "BACKGROUND"}, "(0, 0, 0, 255)": {"class": "UNLABELLED"}, "(10, 187, 210, 255)": {"class": "road,road6x"}, "(21, 227, 153, 255)": {"class": "road,road4x"}, "(35, 198, 233, 255)": {"class": "section,sewer"}, "(232, 196, 16, 255)": {"class": "tactile_paving,tactileblocksroughdots"}, "(252, 125, 24, 255)": {"class": "section,sidewalk"}}
